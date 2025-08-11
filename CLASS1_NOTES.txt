@@ -1,0 +1,88 @@
+web development - 
+
+website - collection of webpages and 
+multimedia packages
+
+web designer - 
+
+frontend - 
+
+html css js jquery bootstrap - web framework
+
+backend - mysql php
+
+ajax, json , api
+
+
+------- level 1
+react / angular 
+mongodb
+
+expressjs/ nodejs
+
+
+mern / mean 
+
+----------------------
+
+level3 
+
+
+user 1    user 2
+
+1000rs  
+in month    2000rs in weekly
+
+whom you will give the offer?
+
+model - brain 
+
+3weeks at 11am chicken briyani 
+
+4week 
+
+python with django / flask 
+
+------------------------------
+
+html / css / javascript
+
+html - hypertext markup language
+predefined 
+
+<p></p> - tag
+body structure:
+
+<!DOCTYPE html>
+<head>
+<title></title>
+<meta></meta>
+<link></link>
+<script></script>
+
+</head>
+<body>
+
+
+</body>
+
+
+</html>
+
+<p attributes>hi - innerHTML</p>
+
+
+file 
+
+foldername/filename.ext
+png ,jpeg ,jpg, gif ,ifif
+
+webp , svg , html  dont
+
+
+
+
+
+
+
+

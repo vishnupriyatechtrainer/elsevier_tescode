@@ -1,0 +1,74 @@
+css | javascript | todays plan - git
+
+stylesheet - css less sass stylus
+
+1, css - inline , internal , external
+
+
+css properties
+
+1, color : red ;  - text color
+prop name : prop value ;
+
+red in hexcode or rgb
+
+#ffffff - white
+#000000 - black
+
+2, background-color: red;
+
+div- division - box 
+float
+width
+
+
+class - common .
+id - unique #
+
+3, float: left right
+
+4, width : 100% em px rem - 16px - 1em
+min-width
+max-width
+
+5,height:
+min-height
+max-height
+
+6,text-align:left center right justify
+
+7,text-transform:uppercase lowercase Capitialize Animal
+
+8.text-decoration:underline none
+
+9,border:1px solid red; dotted... dashed ---
+
+010.border-radius: 5px  - 50% - rectangle - circle
+
+11.padding: 1em - space inside box
+1em - all
+1em 2em - tb lr
+1em 2em 3em 4em - t r b l
+
+
+12,margin: 1em - space outside box
+1em - all
+1em 2em - tb lr
+1em 2em 3em 4em - t r b l
+
+13, line-height
+
+14,word-spacing:
+
+15, letter-spacing
+
+16, font-family:
+font-size:
+font-weight:
+
+17, background-image:url('');
+background-size: 100% 100% - width height
+background-repeat:no-repeat repeat
+
+
+

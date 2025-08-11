@@ -1,0 +1,52 @@
+uppercass
+lower
+capital Animal
+camelcase - onClickEnter
+
+document.getElementById()
+
+<p attrbutes>hi</p> - innerHTML
+
+
+var a 
+
+declarion = assign defintion
+
+console.log(a); - undefined
+
+
+var a = 45fdfdte4
+
+nan  - not an number
+
+null
+                 -1
+var a ="javascript"
+        0123456789
+
+index - 0
+
+a.length - 10
+
+
+
+age = input() - 18years
+
+parseInt()
+18.5years
+
+parseFloat()
+
+
+if age>18{yes}
+else{no}
+
+
+
+
+
+
+
+
+
+
